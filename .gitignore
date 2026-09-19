@@ -1,0 +1,41 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+publish/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vshost.*
+*.cache
+*.pdb
+
+# Signing keys and certificates - never commit these
+*.pfx
+*.snk
+*.p12
+
+# Local databases (the app creates its own on first start)
+*.accdb
+*.mdb
+*.laccdb
+*.ldb
+
+# Installer build output
+*.msi
+Express/
+DiskImages/
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
