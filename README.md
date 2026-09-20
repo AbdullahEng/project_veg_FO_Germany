@@ -9,8 +9,8 @@ A Windows desktop app that creates and prints German invoices for a fruit and ve
 You pick products from a price list, enter the number of boxes and their weight, and the app prints an
 A4 invoice with 7 % VAT, a letterhead and sequential invoice numbers.
 
-I first built it in 2019 for a small fruit and vegetable business in Germany and refactored it in 2026
-([what changed](#2026-refactor)). The user interface and the invoices are in German.
+I first built it in 2019 for a real customer, a small fruit and vegetable business in Germany, and **sold it to them**
+for their day-to-day invoicing. I refactored it in 2026 ([what changed](#2026-refactor)). The user interface and the invoices are in German.
 
 📖 **Full documentation:** [docs/DOCUMENTATION.md](docs/DOCUMENTATION.md): user guide, business rules,
 architecture, database, invoice layout, security notes, troubleshooting and how to extend the project.
